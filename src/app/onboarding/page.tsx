@@ -3,5 +3,5 @@
 import { OnboardingController } from '@/components/onboarding/OnboardingController';
 
 export default function OnboardingPage() {
-  return <OnboardingController />;
+  return <OnboardingController mode="web" />;
 }
